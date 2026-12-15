@@ -12,6 +12,7 @@ function ir(){
   for(const a of $$('.barra nav a'))a.getAttribute('href')==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
   for(const e of $$('.panel'))e.classList.toggle('ver',e.id===t);
   for(const b of $$('.pest button')){const s=b.id==='t-'+t;b.setAttribute('aria-selected',s);b.tabIndex=s?0:-1}
+  {const n=$('.barra nav'),c=n.querySelector('[aria-current]');if(c)n.scrollLeft=c.offsetLeft-n.offsetLeft-(n.clientWidth-c.offsetWidth)/2}
   document.title=({inicio:'Vanex Studio | HUSH, 20 de enero de 2027',hush:'HUSH | Vanex Studio',proximos:'Próximos juegos | Vanex Studio',estudio:'El estudio | Vanex Studio',contacto:'Contacto | Vanex Studio',creditos:'Créditos | Vanex Studio'})[p];
   return p;
 }
