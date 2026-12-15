@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vanex Studio | HUSH, 20 de enero de 2027</title>
+<meta name="description" content="Vanex Studio hace juegos de terror. HUSH llega a PC el 20 de enero de 2027: ella no ve, pero te oye.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HUSH, un juego de Vanex Studio">
+<meta property="og:description" content="Ella no ve. Pero te oye. 20 de enero de 2027 en PC.">
+<meta property="og:image" content="https://eriklope010-coder.github.io/vanex-studio/img/portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d0a">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes/barlowc-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="salta" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+  <a class="marca" href="#inicio" aria-label="Vanex Studio, inicio">
+    <svg viewBox="0 0 46 35" aria-hidden="true"><path d="M0 0h8l15 24v11z"/><path d="M13.4 0h3.800l6.500 17-1.900 3.500z" opacity=".55"/><path d="M38 0h8L25.200 29V19z" opacity=".82"/></svg>
+    <span>Vanex Studio</span>
+  </a>
+  <nav class="scroll" aria-label="Secciones">
+    <a href="#inicio">Inicio</a><a href="#hush">HUSH</a><a href="#proximos">Próximos juegos</a><a href="#estudio">Estudio</a><a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main id="contenido" tabindex="-1">
+
+<section class="pag" id="inicio">
+  <div class="hero" id="hero">
+    <img class="fondo" src="img/portada.jpg" alt="Pasillo del Instituto Vantor a oscuras" width="1920" height="1080">
+    <div class="haz" aria-hidden="true"><img src="img/portada.jpg" alt=""><img class="ella" src="img/ella.jpg" alt=""></div>
+    <div class="texto">
+      <h1><img src="img/logo.png" alt="HUSH" width="1171" height="313"></h1>
+      <p class="lema">Ella no ve. Pero te oye.</p>
+      <p class="fecha"><strong>20 de enero de 2027</strong> <span>PC</span></p>
+      <p class="acciones"><a class="boton" href="#hush">Conoce el juego</a><a class="boton suave" href="lanzamiento.ics" download>Guardar la fecha</a></p>
+    </div>
+    <div class="ruido" aria-hidden="true"><span id="aviso">Mueve la linterna despacio</span><i><b id="nivel"></b></i></div>
+  </div>
+
+  <div class="cuenta banda"><p><strong id="dias">Enero</strong> <span id="diast">de 2027</span></p>
+  <p>Vuelves al instituto que cerró hace dos años. La puerta se bloquea detrás de ti y solo se abre si muere lo que dejaste dentro.</p></div>
+
+  <div class="banda ruleta-b">
+    <div class="cab"><h2>Dentro del Instituto Vantor</h2><button class="boton" id="girar" type="button">Girar la ruleta</button></div>
+    <div class="ruleta" id="ruleta" role="group" aria-roledescription="carrusel" aria-label="Imágenes de HUSH" tabindex="0"><div class="aro" id="aro"></div></div>
+    <div class="mando"><button type="button" id="ant" aria-label="Imagen anterior">‹</button><p id="pie" aria-live="polite"></p><button type="button" id="sig" aria-label="Imagen siguiente">›</button></div>
+  </div>
+
+  <div class="doble">
+    <img src="img/cajon.jpg" alt="Un cajón abierto con un objeto dentro" loading="lazy" width="1280" height="720">
+    <div><h2>Abrir un cajón también es una decisión</h2>
+    <p>Las llaves y los ingredientes pueden estar a la vista o dentro de un mueble, y cambian de sitio en cada partida. No todo lo que hay en los cajones está quieto.</p>
+    <p><a class="boton suave" href="#hush/jugar">Cómo se juega</a></p></div>
+  </div>
+</section>
+
+<section class="pag" id="hush">
+  <div class="titular banda"><div><h1><img src="img/logo.png" alt="HUSH" width="1171" height="313"></h1>
+  <p>Terror en primera persona contra una criatura ciega que te localiza por el ruido que haces.</p></div>
+  <dl><div><dt>Salida</dt><dd>20 de enero de 2027</dd></div><div><dt>Plataforma</dt><dd>PC (Windows)</dd></div><div><dt>Jugadores</dt><dd>Uno</dd></div></dl></div>
+
+  <div class="pest scroll" role="tablist" aria-label="Información de HUSH">
+    <button role="tab" id="t-historia" aria-controls="historia">Historia</button><button role="tab" id="t-criatura" aria-controls="criatura">Experimento 4673</button><button role="tab" id="t-lugar" aria-controls="lugar">El instituto</button><button role="tab" id="t-jugar" aria-controls="jugar">Cómo se juega</button><button role="tab" id="t-ficha" aria-controls="ficha">Ficha</button>
+  </div>
+
+  <div class="panel" role="tabpanel" id="historia" aria-labelledby="t-historia">
+    <div class="doble"><img src="img/llamada.jpg" alt="Un móvil suena sobre una mesa en la oscuridad" loading="lazy" width="1280" height="720">
+    <div><h2>Una llamada, dos años después</h2>
+    <p>Eres médico. Trabajaste en el Instituto Vantor hasta que cerró y juraste no volver a hablar de lo que hicisteis allí.</p>
+    <p>Esta noche te llama Helena Voss, la directora. Los sensores del edificio viejo han vuelto a registrar actividad. El Experimento 4673, el que disteis por muerto, sigue vivo.</p>
+    <p>Solo tú sabes preparar el HUSH-7, el veneno que puede pararlo.</p></div></div>
+    <blockquote class="nota"><p>Día 12. 4673 ya pesa más que yo. Los otros 4672 sujetos murieron. Ella aprende.</p><p>Día 28. Se ha ido la luz. El cristal está roto. Estoy debajo de la mesa y la oigo respirar.</p><footer>Diario de L. Marchetti, biólogo</footer></blockquote>
+  </div>
+
+  <div class="panel" role="tabpanel" id="criatura" aria-labelledby="t-criatura">
+    <figure class="ancha"><img src="img/criatura.jpg" alt="Una araña gigante agarrada a la pared" loading="lazy" width="1920" height="1080"></figure>
+    <div class="banda cifras"><p><strong>210 kg</strong>de peso</p><p><strong>4,1 m</strong>entre patas</p><p><strong>Ciega</strong>pero te oye</p></div>
+    <div class="banda dos"><div><h2>Caza de oído</h2><p>Correr, abrir una puerta de golpe o romper un cristal le dice dónde estás. Agacharte y contener la respiración te da una oportunidad.</p></div><div><h2>Va por paredes y techo</h2><p>No necesita las escaleras ni los pasillos como tú. Si dejas de oírla, mira hacia arriba.</p></div></div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="lugar" aria-labelledby="t-lugar">
+    <div class="doble"><img src="img/capilla.jpg" alt="Capilla del instituto" loading="lazy" width="1280" height="720">
+    <div><h2>Dos plantas y una sola salida</h2><p>Pasillos largos, salas abiertas a los lados y muy pocos sitios donde una puerta te proteja. Hay varias rutas entre casi todos los puntos, para ti y para ella.</p></div></div>
+    <ul class="salas" id="salas"></ul>
+  </div>
+
+  <div class="panel" role="tabpanel" id="jugar" aria-labelledby="t-jugar">
+    <div class="banda"><h2>Cuatro ingredientes, dos impactos</h2>
+    <ol class="pasos"><li><b>Busca</b><span>Registra muebles, encuentra las llaves y abre el camino hasta los cuatro ingredientes.</span></li><li><b>Devuelve la corriente</b><span>Sin ella el laboratorio no funciona. El generador se oye en todo el edificio.</span></li><li><b>Mezcla el HUSH-7</b><span>Vierte cada dosis a mano hasta la marca. Si te pasas, la válvula silba.</span></li><li><b>Acierta dos veces</b><span>El primer frasco la enfurece. El segundo le para el corazón.</span></li></ol></div>
+    <div class="banda dos"><div><h2>Haz ruido, pero lejos de ti</h2><p>Botellas, latas y cuencos suenan donde los lances. Ella irá a mirar. Solo puedes llevar tres.</p></div><div><h2>Cuatro dificultades</h2><p>Fácil, Normal, Difícil y Pesadilla. Los controles se cambian tecla a tecla y puedes reducir el temblor y el balanceo de la cámara.</p></div></div>
+  </div>
+
+  <div class="panel" role="tabpanel" id="ficha" aria-labelledby="t-ficha">
+    <div class="banda"><h2>Ficha del juego</h2>
+    <dl class="ficha"><div><dt>Título</dt><dd>HUSH</dd></div><div><dt>Estudio</dt><dd>Vanex Studio</dd></div><div><dt>Género</dt><dd>Terror y supervivencia en primera persona</dd></div><div><dt>Salida</dt><dd>20 de enero de 2027</dd></div><div><dt>Plataforma</dt><dd>PC (Windows)</dd></div><div><dt>Textos</dt><dd>Español, inglés, chino, hindi y árabe</dd></div><div><dt>Motor</dt><dd>Unreal Engine 5</dd></div><div><dt>Requisitos</dt><dd>Se publicarán antes de la salida</dd></div><div><dt>Contenido</dt><dd>Arañas, sangre, sustos repentinos, sonidos fuertes y luces que parpadean</dd></div></dl></div>
+  </div>
+</section>
+
+<section class="pag" id="proximos">
+  <div class="banda titulo"><h1>Próximos juegos</h1><p>Primero, HUSH. Lo siguiente está en una carpeta, y la carpeta sigue cerrada.</p></div>
+  <div class="banda cartas">
+    <a class="carta grande" href="#hush"><img src="img/criatura.jpg" alt="" loading="lazy" width="1920" height="1080"><span><b>HUSH</b>20 de enero de 2027</span></a>
+    <article class="carta sellada"><span><b>Proyecto 02</b>Sin anunciar</span></article>
+    <article class="carta sellada"><span><b>Proyecto 03</b>Sin anunciar</span></article>
+  </div>
+  <div class="banda cierre"><p>Los anuncios saldrán primero en la cuenta <a href="#contacto">@Vanex_Studio</a>.</p></div>
+</section>
+
+<section class="pag" id="estudio">
+  <div class="banda titulo"><h1>Vanex Studio</h1><p>Un estudio independiente que hace juegos de miedo para jugar con auriculares.</p></div>
+  <div class="doble"><img src="img/comedor.jpg" alt="Comedor abandonado del instituto" loading="lazy" width="1280" height="720">
+  <div><h2>Primero el sonido</h2><p>En HUSH el oído manda. Cada puerta, cada pisada y cada cristal roto cambia lo que pasa después, para quien juega y para lo que le busca.</p></div></div>
+  <div class="banda dos"><div><h2>El miedo se prepara</h2><p>Un susto funciona cuando imagen y sonido llegan a la vez y no lo esperabas. Los afinamos fotograma a fotograma.</p></div><div><h2>Sitios que se recuerdan</h2><p>Preferimos un edificio que acabes conociendo de memoria a un mapa enorme que no mirarías dos veces.</p></div></div>
+</section>
+
+<section class="pag" id="contacto">
+  <div class="banda contacto"><h1>Contacto</h1>
+  <p class="usuario" id="usuario">Vanex_Studio</p>
+  <p>Es nuestro nombre de usuario. Búscalo tal cual, con el guion bajo.</p>
+  <p class="acciones"><button class="boton" id="copiar" type="button">Copiar el usuario</button><a class="boton suave" href="lanzamiento.ics" download>Guardar la fecha de HUSH</a></p>
+  <p id="copiado" role="status"></p>
+  <div class="dos"><div><h2>Prensa y creadores</h2><p>Puedes usar las imágenes de esta web para hablar de HUSH. Menciona a @Vanex_Studio.</p></div><div><h2>Jugadores</h2><p>¿Dudas, ideas o un susto que contar? Escribe un mensaje a @Vanex_Studio.</p></div></div></div>
+</section>
+
+<section class="pag" id="creditos">
+  <div class="banda titulo"><h1>Créditos</h1><p>HUSH es un juego de Vanex Studio. Estos recursos de terceros aparecen en él y en las imágenes de esta web.</p></div>
+  <div class="banda creditos">
+    <h2>Modelos 3D, licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a></h2><p>Todos se han modificado para el juego.</p>
+    <ul>
+    <li><a href="https://sketchfab.com/3d-models/hi-fi-spider-ff8a4433a5d449a3a0fc54989185a024">hi-fi-spider</a>, de jonmariano21</li>
+    <li><a href="https://sketchfab.com/3d-models/linterna-cuarto-3ac0444475ec436d913c0dc4cd716052">Linterna (cuarto)</a>, de xaxaduhh226</li>
+    <li><a href="https://sketchfab.com/3d-models/gravel-rally-tree-pack-27-trees-3-seasons-65da19fc1a4449a988f8dbaf2513ae59">Gravel Rally tree pack</a>, de deni_spa</li>
+    <li><a href="https://sketchfab.com/3d-models/low-poly-abandoned-hospital-21f2717e0f824b1fbc79205e549b1abb">Low-poly Abandoned hospital</a>, de Alexandrovich</li>
+    <li><a href="https://sketchfab.com/3d-models/samsung-phone-606d87c8f22d4e0ebbd45f2ab4e1cc15">Samsung Phone</a>, de DAKSH_2009</li>
+    <li><a href="https://sketchfab.com/3d-models/car-interior-c5f830a811af4917972de8fa47949de9">Car interior</a>, de Gerhald</li></ul>
+    <h2>Otros recursos</h2><p>Muebles, objetos y texturas de Poly Haven (CC0). Sonidos de Freesound y BigSoundBank (CC0). Voz de Helena Voss generada con ElevenLabs. Tipografías Barlow, Barlow Condensed y Special Elite, de Google Fonts. Hecho con Unreal Engine 5.</p>
+  </div>
+</section>
+</main>
+
+<footer class="pie banda"><p>© 2026 Vanex Studio</p><nav aria-label="Pie"><a href="#hush">HUSH</a><a href="#contacto">@Vanex_Studio</a><a href="#creditos">Créditos</a></nav></footer>
+
+<dialog id="visor" aria-label="Imagen ampliada"><img src="img/portada.jpg" alt=""><p></p><button type="button" id="cerrar" aria-label="Cerrar">×</button></dialog>
+<script src="app.js"></script>
+</body>
+</html>
